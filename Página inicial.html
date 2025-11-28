@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adoção de Cães e Gatos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff; /* Bege */
+      color: #333;
+    }
+
+    header {
+      background-color: #9BC6FF; /* Azul bebê */
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #e0f0fa;
+      padding: 10px;
+    }
+
+    nav button {
+      background-color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav button:hover {
+      background-color: #7bd1f0;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: rgb(247, 244, 244);
+      border: 1px solid #3e78c5;
+      border-radius: 8px;
+      margin: 15px;
+      padding: 15px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #96d9f0;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Adote seu amigo conosco</h1>
+    <p>O amigo certo está esperando por você!</p>
+  </header>
+
+  <nav>
+    <button onclick="filtrarAnimais('cachorro')">Cães</button>
+  </nav>
+
+  <a href="Doações.html">
+    <button>Ir para Página de Doação</button>
+</a>
+
+
+
+  <div class="container" id="lista-animais">
+    <!-- Cards de animais -->
+    <div class="card" data-tipo="cachorro">
+      <h3>Thor</h3>
+      <p>Vira-Lata</p>
+      <p>Idade: 2 anos</p>
+      <a href="Thor.html" target="_blank"> Mais detalhes </a>
+    </div>
+
+    <div class="card" data-tipo="cachorro">
+      <h3>Luna</h3>
+      <p>Pastor Alemão</p>
+      <p>Idade: 9 anos</p>
+      <a href="Luna.html" target="_blank"> Mais detalhes </a>
+    </div>
+
+    <div class="card" data-tipo="cachorro">
+      <h3>Bob</h3>
+      <p>Raça: Vira-Lata</p>
+      <p>Idade: 5 anos</p>
+      <a href="Bob.html" target="_blank"> Mais detalhes </a>
+    </div>
+
+    <div class="card" data-tipo="cachorro">
+      <h3>Mimi</h3>
+      <p>Vira-Lata</p>
+      <p>Idade: 8 anos</p>
+      <a href="Mimi.html" target="_blank"> Mais detalhes </a>
+    </div>
+  </div>
+
+  
+<br>
+
+
+<div class="container" id="lista-animais">
+    <!-- Cards de animais -->
+    <div class="card" data-tipo="cachorro">
+      <h3>Pitico</h3>
+      <p>Vira-Lata</p>
+      <p>Idade: 2 anos</p>
+      <a href="Pitico.html" target="_blank"> Mais detalhes </a>
+    </div>
+
+    
+    <div class="card" data-tipo="cachorro">
+        <h3>Melani</h3>
+        <p>Vira-Lata</p>
+        <p>Idade: 7 anos</p>
+        <a href="Melani.html" target="_blank"> Mais detalhes </a>
+      </div>
+
+      
+    <div class="card" data-tipo="cachorro">
+        <h3>Princesa</h3>
+        <p>Salsicha</p>
+        <p>Idade: 8 meses </p>
+        <a href="Princesa.html" target="_blank"> Mais detalhes </a>
+      </div>
+
+      
+    <div class="card" data-tipo="cachorro">
+        <h3>Leitinho </h3>
+        <p>Vira-Lata</p>
+        <p>Idade: 6 anos</p>
+        <a href="Leitinho.html" target="_blank"> Mais detalhes </a>
+      </div>
+
+      <br>
+      <br>
+      
+      
+  </script>
+
+</body>
+</html>

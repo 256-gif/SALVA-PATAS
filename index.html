@@ -1,0 +1,86 @@
+<html>
+
+<bodybgcolor="FFFAF0"></body>
+
+    <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salva Patas Oficial</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #cce7f5; /* azul bebê */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      background-color: FFFAF0;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 50px 55px rgba(8, 102, 226, 0.1);
+      animation: fadeIn 3s ease-out;
+    }
+
+    h1 {
+      color: #4a90e2;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #333;
+      font-size: 1.1em;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: #4a90e2;
+      color: #fbf5e6;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #357ab8;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bem-vindo ao SALVA PATAS</h1>
+    <p>Adotar é muito mais do que oferecer um lar, é transformar uma vida.</p>
+    <p id="mensagem" style="display: none; margin-top: 20px;"></p>
+    <a href="Página inicial.html">Clique aqui para começar!</a>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      const mensagem = document.getElementById('mensagem');
+      mensagem.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
